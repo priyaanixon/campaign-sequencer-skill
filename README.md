@@ -25,3 +25,19 @@ Turn a single product update or campaign brief into a complete, launch-ready mar
    ```bash
    git clone https://github.com/[priyaanixon]/campaign-sequencer-skill.git
    cd campaign-sequencer-skill
+
+   ## Easiest Setup (No Coding, ~2 Minutes)
+
+1. Create a new **Project** in Claude called `Campaign Sequencer`.
+2. Open [`SKILL.md`](.claude/skills/campaign-sequencer/SKILL.md), click **Copy raw file** (top-right), and paste it into **Project instructions**.
+3. Download and upload these files into **Project knowledge**:
+   - `context/brand-voice.md` (edit with your tone first)
+   - `context/icp-personas.md` (edit with your audience first)
+   - Everything inside `.claude/skills/campaign-sequencer/templates/`
+4. Start a chat in that project and paste this:
+
+   Product / update:
+   Audience:
+   Main problem it solves:
+   Proof / result:
+   Call to action + link:
