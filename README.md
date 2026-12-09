@@ -26,7 +26,7 @@ Turn a single product update or campaign brief into a complete, launch-ready mar
    git clone https://github.com/[priyaanixon]/campaign-sequencer-skill.git
    cd campaign-sequencer-skill
 
-   ## Easiest Setup (No Coding, ~2 Minutes)
+## Easiest Setup (No Coding, ~2 Minutes)
 
 1. Create a new **Project** in Claude called `Campaign Sequencer`.
 2. Open [`SKILL.md`](.claude/skills/campaign-sequencer/SKILL.md), click **Copy raw file** (top-right), and paste it into **Project instructions**.
